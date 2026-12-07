@@ -78,6 +78,7 @@ A curated list of awesome free online tools for developers, designers, and every
 | Tool | Description | Link |
 |------|-------------|------|
 | **Unit Converter** | Convert length, mass, temperature, area, volume, speed, time, data storage, pressure, energy, power and angle units. | [unit.aitinytools.com](https://unit.aitinytools.com) |
+| **Device Tool Shed** | Browser tests for webcams, microphones, displays, keyboards, and controllers. | [devicetoolshed.com](https://devicetoolshed.com/) |
 
 ## Driving Test
 
