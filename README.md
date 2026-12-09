@@ -57,6 +57,7 @@ A curated list of awesome free online tools for developers, designers, and every
 | Tool | Description | Link |
 |------|-------------|------|
 | **Text Diff** | Compare two texts online with line-by-line differences highlighted side by side or in unified view. | [diff.aitinytools.com](https://diff.aitinytools.com) |
+| **Text Tool Shed** | Count words, compare drafts, and clean pasted text directly in the browser. | [texttoolshed.com](https://texttoolshed.com/) |
 
 ## Network & Hardware
 
