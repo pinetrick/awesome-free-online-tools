@@ -72,6 +72,7 @@ A curated list of awesome free online tools for developers, designers, and every
 |------|-------------|------|
 | **Image Compressor** | Compress JPEG, PNG, WebP images in browser — no upload, 100% private. Adjust quality, resize and download. | [imgcompress.aitinytools.com](https://imgcompress.aitinytools.com) |
 | **QR Code Generator** | Convert any text or URL into a QR code instantly. Customize size, error correction level and colors. | [qrcode.aitinytools.com](https://qrcode.aitinytools.com/) |
+| **QR Code Shed** | Read a QR code from a saved image or camera frame and inspect the encoded text. | [qrcodeshed.com](https://qrcodeshed.com/qr-code-scanner/) |
 
 ## Utilities
 
