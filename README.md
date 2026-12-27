@@ -57,6 +57,7 @@ A curated list of awesome free online tools for developers, designers, and every
 | Tool | Description | Link |
 |------|-------------|------|
 | **Text Diff** | Compare two texts online with line-by-line differences highlighted side by side or in unified view. | [diff.aitinytools.com](https://diff.aitinytools.com) |
+| **Sofia Instagram Character Counter** | Count characters in a draft caption against the Instagram post limit. | [sofia-post.com](https://www.sofia-post.com/en/tools/character-counter/instagram) |
 
 ## Network & Hardware
 
