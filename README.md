@@ -71,6 +71,7 @@ A curated list of awesome free online tools for developers, designers, and every
 | Tool | Description | Link |
 |------|-------------|------|
 | **Image Compressor** | Compress JPEG, PNG, WebP images in browser — no upload, 100% private. Adjust quality, resize and download. | [imgcompress.aitinytools.com](https://imgcompress.aitinytools.com) |
+| **LobbyClip photo layout** | Combine two photos into a layout and download a PNG for free without signup; separate video generation is paid. | [lobbyclip.com](https://www.lobbyclip.com/) |
 | **QR Code Generator** | Convert any text or URL into a QR code instantly. Customize size, error correction level and colors. | [qrcode.aitinytools.com](https://qrcode.aitinytools.com/) |
 
 ## Utilities
