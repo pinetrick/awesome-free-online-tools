@@ -77,6 +77,7 @@ A curated list of awesome free online tools for developers, designers, and every
 
 | Tool | Description | Link |
 |------|-------------|------|
+| **SpinWheelSocial** | Use a customizable wheel to select a participant from a roster or run a giveaway in OBS. | [spinwheelsocial.com](https://spinwheelsocial.com/) |
 | **Unit Converter** | Convert length, mass, temperature, area, volume, speed, time, data storage, pressure, energy, power and angle units. | [unit.aitinytools.com](https://unit.aitinytools.com) |
 
 ## Driving Test
